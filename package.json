@@ -1,0 +1,32 @@
+{
+  "name": "testcasecrafter",
+  "version": "2.0.0",
+  "description": "一键生成测试用例工具",
+  "type": "module",
+  "private": true,
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "references/",
+    "src/",
+    "templates/",
+    "tsconfig.json"
+  ],
+  "scripts": {
+    "convert": "tsx src/converter.ts",
+    "generate": "tsx src/generator.ts",
+    "test": "node --import tsx --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit --pretty false"
+  },
+  "dependencies": {
+    "tsx": "^4.7.0",
+    "yaml": "^2.9.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
