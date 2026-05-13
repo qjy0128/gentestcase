@@ -90,7 +90,7 @@ function toText(value: string | string[]): string {
 function createMetadata(): Record<string, unknown> {
   return {
     creator: {
-      name: 'testcasecrafter',
+      name: 'TestcaseCrafter',
       version: '2.0.0',
     },
     created: new Date().toISOString(),

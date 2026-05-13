@@ -121,7 +121,7 @@ npx tsx src/generator.ts -i postman_collection.json -o cases.md
 ## 目录结构
 
 ```
-testcasecrafter/
+TestcaseCrafter/
 ├── SKILL.md                      # 技能说明
 ├── README.md                     # 本文件
 ├── package.json                  # Node.js配置

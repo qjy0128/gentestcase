@@ -235,7 +235,7 @@ description: >
 ## 目录结构
 
 ```
-testcasecrafter/
+TestcaseCrafter/
 ├── SKILL.md                           # 本技能说明
 ├── references/                        # 参考标准
 │   ├── testcase-standard.md          # 测试用例编写标准
@@ -316,5 +316,5 @@ npx tsx src/generator.ts --input postman_collection.json --output postman-cases.
 ## 版本信息
 
 - **版本**: 2.0.0
-- **名称**: testcasecrafter（原 TestcaseCrafter）
+- **名称**: TestcaseCrafter
 - **更新日期**: 2026-05-12
